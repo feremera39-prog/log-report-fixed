@@ -1,0 +1,17 @@
+Skipping image OS validation for hb__a7767d177f9bc3cae1cdd2d6de388e27: docker inspect returned 1
+Collecting main service artifacts
+Failed to download artifact '/app/out.json' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "C:\Users\meraf\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\trial\artifact_handler.py", line 330, in _download_artifact
+    await source_env.service_download_file(
+  File "C:\Users\meraf\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 1025, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "C:\Users\meraf\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 1010, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "C:\Users\meraf\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker_unix.py", line 185, in download_file
+    await self._env._run_docker_compose_command(
+  File "C:\Users\meraf\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 631, in _run_docker_compose_command
+    raise RuntimeError(
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__ktuqho4__env --project-directory C:\Users\meraf\Downloads\log-report\environment -f C:\Users\meraf\AppData\Local\Temp\tmpjz_nqe40\log-report__ktUqho4__env-docker-compose-resources.json -f C:\Users\meraf\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker-compose-build.yaml -f C:\Users\meraf\AppData\Local\Temp\tmpo0_611ti\docker-compose-mounts.json cp main:/app/out.json jobs\2026-07-14__23-21-57\log-report__ktUqho4\artifacts\app\out.json. Return code: 1. Stdout:  log-report__ktuqho4__env-main-1 Copying log-report__ktuqho4__env-main-1:/app/out.json to jobs\2026-07-14__23-21-57\log-report__ktUqho4\artifacts\app\out.json
+Error response from daemon: Could not find the file /app/out.json in container d6d56e644f5b068ea092186c20d3ed0c45516ded7b832d7dc349e6040cbc5234
+. Stderr: None. 
